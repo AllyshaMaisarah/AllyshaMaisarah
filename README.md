@@ -1,16 +1,105 @@
-## Hi there 👋
+<img src="./banner.svg" alt="Allysha Maisarah: cybersecurity labs and CTF write-ups" width="100%">
 
-<!--
-**AllyshaMaisarah/AllyshaMaisarah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hi, I'm Allysha 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://img.shields.io/badge/Focus-Web_Security-ddad7d?style=for-the-badge&labelColor=1f3532" alt="Focus: Web Security">
+<img src="https://img.shields.io/badge/Skills-Enumeration-ddad7d?style=for-the-badge&labelColor=1f3532" alt="Skills: Enumeration">
+<img src="https://img.shields.io/badge/Skills-CTF-ddad7d?style=for-the-badge&labelColor=1f3532" alt="Skills: CTF">
+<img src="https://img.shields.io/badge/Learning-Pentesting-ddad7d?style=for-the-badge&labelColor=1f3532" alt="Learning: Pentesting">
+
+</div>
+
+I'm a cybersecurity student who learns by **breaking deliberately vulnerable machines** and writing up what I tried, what worked and why.
+
+## 👩‍💻 About Me
+
+- 🎓 Studying cybersecurity through hands-on labs
+- 🚩 Solving CTFs on **VulnHub** and **TryHackMe**
+- 🕸️ Testing web apps for SQL injection, XSS and broken authentication
+- ✍️ Sharing walkthroughs with the steps, evidence and lessons learned
+
+## 🔍 Current Focus
+
+- Web application security
+- Network scanning and service enumeration
+- Linux privilege escalation
+- Packet analysis and vulnerability assessment
+
+## 🏆 Featured Write-ups
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ☢️ [Doomsday: 1](https://github.com/AllyshaMaisarah/doomsday-1-walkthrough)
+
+<sub>VulnHub · two machines</sub>
+
+Solved on my second attempt, after nine experiments.
+
+`SQL injection` `command injection`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌙 [BlueMoon](https://github.com/AllyshaMaisarah/Vulnerable-Machine-Bluemoon)
+
+<sub>VulnHub · boot to root</sub>
+
+From a hidden QR code to SSH access, then root.
+
+`sudo` `Docker` `Hydra`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧃 [OWASP Juice Shop](https://github.com/AllyshaMaisarah/owasp-juice-shop-walkthrough)
+
+<sub>Web application</sub>
+
+Five findings, including an admin login bypass.
+
+`DOM XSS` `SQL injection`
+
+</td>
+<td width="50%" valign="top">
+
+### 💘 [TryHeartMe](https://github.com/AllyshaMaisarah/TryHackMe-Walkthrough-TryHeartMe)
+
+<sub>TryHackMe · web</sub>
+
+Changed my role and credits by editing a token.
+
+`JWT` `access control`
+
+</td>
+</tr>
+</table>
+
+## 🧪 Labs and Notes
+
+- 📡 [Enumeration](https://github.com/AllyshaMaisarah/Lab---C5-Enumeration): NetBIOS, DNS, SMTP, FTP, SMB, SNMP and more
+- 🦈 [Scanning, packet analysis and vulnerability assessment](https://github.com/AllyshaMaisarah/Lab-6-Network-Scanning-Packet-Analysis-Vulnerability-Assessment)
+- 📚 [Threats vs. vulnerabilities](https://github.com/AllyshaMaisarah/Threat-Vs-Vulnerability): ten worked scenarios
+
+## 🛠️ Toolbox
+
+**Scan and enumerate**<br>
+<img src="https://img.shields.io/badge/Nmap-1f3532?style=for-the-badge&labelColor=1f3532" alt="Nmap"> <img src="https://img.shields.io/badge/Gobuster-1f3532?style=for-the-badge&labelColor=1f3532" alt="Gobuster"> <img src="https://img.shields.io/badge/enum4linux-1f3532?style=for-the-badge&labelColor=1f3532" alt="enum4linux">
+
+**Analyse**<br>
+<img src="https://img.shields.io/badge/Wireshark-1f3532?style=for-the-badge&labelColor=1f3532&logo=wireshark&logoColor=ddad7d" alt="Wireshark"> <img src="https://img.shields.io/badge/Nessus-1f3532?style=for-the-badge&labelColor=1f3532" alt="Nessus"> <img src="https://img.shields.io/badge/CyberChef-1f3532?style=for-the-badge&labelColor=1f3532" alt="CyberChef">
+
+**Exploit**<br>
+<img src="https://img.shields.io/badge/Burp_Suite-1f3532?style=for-the-badge&labelColor=1f3532&logo=burpsuite&logoColor=ddad7d" alt="Burp Suite"> <img src="https://img.shields.io/badge/Metasploit-1f3532?style=for-the-badge&labelColor=1f3532&logo=metasploit&logoColor=ddad7d" alt="Metasploit"> <img src="https://img.shields.io/badge/Hydra-1f3532?style=for-the-badge&labelColor=1f3532" alt="Hydra">
+
+**Platform**<br>
+<img src="https://img.shields.io/badge/Kali_Linux-1f3532?style=for-the-badge&labelColor=1f3532&logo=kalilinux&logoColor=ddad7d" alt="Kali Linux"> <img src="https://img.shields.io/badge/Docker-1f3532?style=for-the-badge&labelColor=1f3532&logo=docker&logoColor=ddad7d" alt="Docker">
+
+<div align="center">
+<sub>🔒 Everything here was done in isolated labs or on platforms built for practice.</sub>
+</div>
