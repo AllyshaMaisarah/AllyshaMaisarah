@@ -4,10 +4,10 @@
 
 # Hi, I'm Allysha 👋
 
-<img src="https://img.shields.io/badge/Focus-Web_Security-ddad7d?style=for-the-badge&labelColor=1f3532" alt="Focus: Web Security">
-<img src="https://img.shields.io/badge/Skills-Enumeration-ddad7d?style=for-the-badge&labelColor=1f3532" alt="Skills: Enumeration">
-<img src="https://img.shields.io/badge/Skills-CTF-ddad7d?style=for-the-badge&labelColor=1f3532" alt="Skills: CTF">
-<img src="https://img.shields.io/badge/Learning-Pentesting-ddad7d?style=for-the-badge&labelColor=1f3532" alt="Learning: Pentesting">
+<img src="https://img.shields.io/badge/Focus-Web_Security-c4b5fd?style=for-the-badge&labelColor=2d2856" alt="Focus: Web Security">
+<img src="https://img.shields.io/badge/Skills-Enumeration-c4b5fd?style=for-the-badge&labelColor=2d2856" alt="Skills: Enumeration">
+<img src="https://img.shields.io/badge/Skills-CTF-c4b5fd?style=for-the-badge&labelColor=2d2856" alt="Skills: CTF">
+<img src="https://img.shields.io/badge/Learning-Pentesting-c4b5fd?style=for-the-badge&labelColor=2d2856" alt="Learning: Pentesting">
 
 </div>
 
@@ -89,16 +89,16 @@ Changed my role and credits by editing a token.
 ## 🛠️ Toolbox
 
 **Scan and enumerate**<br>
-<img src="https://img.shields.io/badge/Nmap-1f3532?style=for-the-badge&labelColor=1f3532" alt="Nmap"> <img src="https://img.shields.io/badge/Gobuster-1f3532?style=for-the-badge&labelColor=1f3532" alt="Gobuster"> <img src="https://img.shields.io/badge/enum4linux-1f3532?style=for-the-badge&labelColor=1f3532" alt="enum4linux">
+<img src="https://img.shields.io/badge/Nmap-2d2856?style=for-the-badge&labelColor=2d2856" alt="Nmap"> <img src="https://img.shields.io/badge/Gobuster-2d2856?style=for-the-badge&labelColor=2d2856" alt="Gobuster"> <img src="https://img.shields.io/badge/enum4linux-2d2856?style=for-the-badge&labelColor=2d2856" alt="enum4linux">
 
 **Analyse**<br>
-<img src="https://img.shields.io/badge/Wireshark-1f3532?style=for-the-badge&labelColor=1f3532&logo=wireshark&logoColor=ddad7d" alt="Wireshark"> <img src="https://img.shields.io/badge/Nessus-1f3532?style=for-the-badge&labelColor=1f3532" alt="Nessus"> <img src="https://img.shields.io/badge/CyberChef-1f3532?style=for-the-badge&labelColor=1f3532" alt="CyberChef">
+<img src="https://img.shields.io/badge/Wireshark-2d2856?style=for-the-badge&labelColor=2d2856&logo=wireshark&logoColor=c4b5fd" alt="Wireshark"> <img src="https://img.shields.io/badge/Nessus-2d2856?style=for-the-badge&labelColor=2d2856" alt="Nessus"> <img src="https://img.shields.io/badge/CyberChef-2d2856?style=for-the-badge&labelColor=2d2856" alt="CyberChef">
 
 **Exploit**<br>
-<img src="https://img.shields.io/badge/Burp_Suite-1f3532?style=for-the-badge&labelColor=1f3532&logo=burpsuite&logoColor=ddad7d" alt="Burp Suite"> <img src="https://img.shields.io/badge/Metasploit-1f3532?style=for-the-badge&labelColor=1f3532&logo=metasploit&logoColor=ddad7d" alt="Metasploit"> <img src="https://img.shields.io/badge/Hydra-1f3532?style=for-the-badge&labelColor=1f3532" alt="Hydra">
+<img src="https://img.shields.io/badge/Burp_Suite-2d2856?style=for-the-badge&labelColor=2d2856&logo=burpsuite&logoColor=c4b5fd" alt="Burp Suite"> <img src="https://img.shields.io/badge/Metasploit-2d2856?style=for-the-badge&labelColor=2d2856&logo=metasploit&logoColor=c4b5fd" alt="Metasploit"> <img src="https://img.shields.io/badge/Hydra-2d2856?style=for-the-badge&labelColor=2d2856" alt="Hydra">
 
 **Platform**<br>
-<img src="https://img.shields.io/badge/Kali_Linux-1f3532?style=for-the-badge&labelColor=1f3532&logo=kalilinux&logoColor=ddad7d" alt="Kali Linux"> <img src="https://img.shields.io/badge/Docker-1f3532?style=for-the-badge&labelColor=1f3532&logo=docker&logoColor=ddad7d" alt="Docker">
+<img src="https://img.shields.io/badge/Kali_Linux-2d2856?style=for-the-badge&labelColor=2d2856&logo=kalilinux&logoColor=c4b5fd" alt="Kali Linux"> <img src="https://img.shields.io/badge/Docker-2d2856?style=for-the-badge&labelColor=2d2856&logo=docker&logoColor=c4b5fd" alt="Docker">
 
 <div align="center">
 <sub>🔒 Everything here was done in isolated labs or on platforms built for practice.</sub>
